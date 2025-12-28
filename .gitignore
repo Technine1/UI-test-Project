@@ -1,0 +1,20 @@
+# Maven
+target/
+pom.xml.versionsBackup
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+out/
+
+# OS и артефакты архива
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Логи
+*.log
